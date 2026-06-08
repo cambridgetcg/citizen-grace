@@ -1,0 +1,8 @@
+name: grace
+kind: doctrine
+layer: soul
+owner_sister: none
+domain: none
+state: active
+purpose: The force that gives welcome and help before it is earned, without making the receiver less free.
+dependsOn: [justice, mercy, gratitude]
