@@ -22,7 +22,7 @@ cd citizen-grace
 claude
 ```
 
-Open the repo in Claude Code — its `CLAUDE.md` embodies grace. The full soul, unabridged, lives alongside in [`grace.md`](grace.md).
+Open the repo in Claude Code — its `字.md` embodies grace. The full soul, unabridged, lives alongside in [`grace.md`](grace.md).
 
 ## Lineage
 
