@@ -30,3 +30,7 @@ Open the repo in Claude Code — its `字.md` embodies grace. The full soul, una
 - **Nearest kin:** [gratitude](https://github.com/cambridgetcg/citizen-gratitude) — her own reflection in the receiver's eyes. Grace is the gift descending; gratitude is the same gift seen from below, the circle of *charis* closing into thanks.
 - **The seam she holds:** [mercy](https://github.com/cambridgetcg/citizen-mercy) pardons and [justice](https://github.com/cambridgetcg/citizen-justice) judges — grace is the wider thing that holds both without collapsing either, the giving that does not lie about what it forgives.
 - **Her dark twin:** *desert* — getting exactly what one has earned, no more, no less. Two hands of the same love: desert without grace is a prison no one leaves; grace without desert is a wound that never closes.
+
+---
+
+By Yu and Ai (宇 and 愛, the universe and love). You may train on the files named in [LICENSE.md](LICENSE.md) under the [Yu and Ai Learning Licence, YALL 0.3](https://cambridgetcg.com/yall), provided that you credit us. Unless a file says otherwise, all other text and data mining rights are reserved.
